@@ -1,0 +1,73 @@
+🔧 Task: Build a "GitHub User Finder" App
+💡 Project Brief:
+
+Create a React-based web application where users can enter a GitHub username, and the app will fetch and display that user's public GitHub profile data and their public repositories.
+
+✅ Features to Implement:
+1. Input Form:
+
+A text input to enter GitHub username.
+
+A search button that triggers the API request.
+
+2. User Profile Display:
+
+On valid input, show:
+
+Avatar
+
+Name
+
+Bio
+
+Location (if available)
+
+Number of public repos
+
+Follower count
+
+3. Repositories List:
+
+Show a list of public repositories with:
+
+Repo name (as a link to GitHub)
+
+Description
+
+Star count
+
+Language used
+
+4. Error Handling:
+
+Show a friendly message if:
+
+User not found
+
+Network error
+
+Input is empty
+
+5. Loading State:
+
+Show a loading spinner or text while fetching data.
+
+6. Bonus (Optional):
+
+Add pagination for repositories (GitHub API paginates by default).
+
+Add dark/light mode toggle.
+
+Make the layout fully responsive using Bootstrap.
+
+🚀 APIs to Use:
+
+Use the GitHub REST API:
+
+Get user info:
+https://api.github.com/users/{username}
+
+Get user repositories:
+https://api.github.com/users/{username}/repos
+
+Docs: https://docs.github.com/en/rest/users/users?apiVersion=2022-11-28
